@@ -140,6 +140,17 @@ export const tools = [
     logo: "https://appflight.ai/logo.png"
   },
   {
+    name: "GetAppNiche",
+    description: "See what any App Store or Google Play app earns and which niches make money before you build. Free revenue checker and keyword tool.",
+    url: "https://getappniche.com",
+    category: "aso",
+    pricing: "paid",
+    platform: "Web",
+    gradient: "from-blue-500 to-cyan-500",
+    emoji: "🧭",
+    logo: "https://www.google.com/s2/favicons?domain=getappniche.com&sz=128"
+  },
+  {
     name: "AppFollow",
     description: "AI-powered review management and ASO platform. Centralized reviews across all stores.",
     url: "https://appfollow.io",
