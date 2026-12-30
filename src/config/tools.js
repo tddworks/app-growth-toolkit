@@ -47,6 +47,16 @@ export const tools = [
     emoji: "🎬",
     logo: "https://www.google.com/s2/favicons?domain=previewed.app&sz=128"
   },
+  {
+    name: "App Store Screenshot Resizer",
+    description: "Resize screenshots to App Store and Google Play sizes in your browser. No upload, no sign-up.",
+    url: "https://www.spectivmedia.co/tools/app-store-screenshot-resizer",
+    category: "screenshots",
+    pricing: "free",
+    platform: "Web",
+    gradient: "from-indigo-500 to-blue-500",
+    emoji: "📐"
+  },
 
   // App Store Connect Management
   {
